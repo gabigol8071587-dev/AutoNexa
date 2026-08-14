@@ -1,0 +1,67 @@
+# Git Ignore - BREMEN
+
+# Ambientes Python
+venv/
+env/
+ENV/
+.venv
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Dependências
+node_modules/
+package-lock.json
+*.egg-info/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+dist/
+build/
+*.pyc
+
+# Logs
+*.log
+logs/
+
+# Database
+db.sqlite3
+*.db
+
+# Media
+media/
+uploads/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Temporary
+temp/
+tmp/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+htmlcov/
+.coverage
+
+# Docker
+.dockerignore

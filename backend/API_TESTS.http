@@ -1,0 +1,104 @@
+"""
+Arquivo de testes para a API Django
+Salve como 'api.http' e use a extensão REST Client do VS Code
+"""
+
+### Variáveis
+@baseUrl = http://localhost:8000/api/v1
+@contentType = application/json
+
+### 1. REGISTRO DE NOVO USUÁRIO
+POST {{baseUrl}}/auth/users/
+Content-Type: {{contentType}}
+
+{
+  "email": "cliente@example.com",
+  "first_name": "João",
+  "last_name": "Silva",
+  "password": "senha123456",
+  "password_confirm": "senha123456"
+}
+
+### 2. LOGIN
+# Salve o access token da resposta
+POST {{baseUrl}}/auth/login/
+Content-Type: {{contentType}}
+
+{
+  "email": "cliente@example.com",
+  "password": "senha123456"
+}
+
+### 3. OBTER PERFIL DO USUÁRIO ATUAL
+GET {{baseUrl}}/auth/users/me/
+Authorization: Bearer SEU_ACCESS_TOKEN_AQUI
+
+### 4. ALTERAR SENHA
+POST {{baseUrl}}/auth/users/change_password/
+Authorization: Bearer SEU_ACCESS_TOKEN_AQUI
+Content-Type: {{contentType}}
+
+{
+  "old_password": "senha123456",
+  "new_password": "novaSenha123456",
+  "new_password_confirm": "novaSenha123456"
+}
+
+### 5. LOGOUT
+POST {{baseUrl}}/auth/users/logout/
+Authorization: Bearer SEU_ACCESS_TOKEN_AQUI
+Content-Type: {{contentType}}
+
+{
+  "refresh": "SEU_REFRESH_TOKEN_AQUI"
+}
+
+### 6. REFRESH TOKEN (obter novo access token)
+POST {{baseUrl}}/auth/refresh/
+Content-Type: {{contentType}}
+
+{
+  "refresh": "SEU_REFRESH_TOKEN_AQUI"
+}
+
+### 7. LISTAR USUÁRIOS (apenas admin)
+GET {{baseUrl}}/auth/users/
+Authorization: Bearer SEU_ADMIN_ACCESS_TOKEN
+
+### 8. OBTER DETALHES DE USUÁRIO ESPECÍFICO
+GET {{baseUrl}}/auth/users/1/
+Authorization: Bearer SEU_ACCESS_TOKEN_AQUI
+
+### 9. LISTAR PERFIS DE CLIENTES (admin)
+GET {{baseUrl}}/admin/profiles/
+Authorization: Bearer SEU_ADMIN_ACCESS_TOKEN
+
+### 10. CRIAR/ATUALIZAR PERFIL DO CLIENTE
+PATCH {{baseUrl}}/admin/profiles/1/
+Authorization: Bearer SEU_ACCESS_TOKEN_AQUI
+Content-Type: {{contentType}}
+
+{
+  "phone": "(11) 98765-4321",
+  "address": "Rua Exemplo, 123",
+  "city": "São Paulo",
+  "state": "SP",
+  "postal_code": "01234-567"
+}
+
+### 11. VISUALIZAR LOGS DE AUDITORIA (admin)
+GET {{baseUrl}}/admin/audit-logs/
+Authorization: Bearer SEU_ADMIN_ACCESS_TOKEN
+
+### 12. LOGS DE AUDITORIA POR USUÁRIO
+GET {{baseUrl}}/admin/audit-logs/by_user/?user_id=1
+Authorization: Bearer SEU_ADMIN_ACCESS_TOKEN
+
+### 13. LOGS DE AUDITORIA POR MODELO
+GET {{baseUrl}}/admin/audit-logs/by_model/?model_name=User
+Authorization: Bearer SEU_ADMIN_ACCESS_TOKEN
+
+### 14. CRIAR ADMIN (via shell Django)
+# python manage.py shell
+# from apps.users.models import User
+# User.objects.create_superuser(email='admin@example.com', password='admin123456')
