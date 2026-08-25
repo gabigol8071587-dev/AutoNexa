@@ -152,7 +152,7 @@ setFormError(error instanceof Error ? error.message : typeof error === 'string' 
         <div className="mb-10 rounded-3xl bg-[#f7f2f1] p-6">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <p className="text-sm uppercase tracking-[0.24em] text-[#5c0000]/80">Checkout Bremen</p>
+              <p className="text-sm uppercase tracking-[0.24em] text-[#5c0000]/80">Checkout AutoNexa</p>
               <h1 className="mt-2 text-3xl font-semibold text-gray-950">Finalize seu pedido em 3 etapas</h1>
             </div>
             <div className="grid w-full gap-3 lg:w-auto lg:grid-cols-3">
@@ -316,7 +316,7 @@ setFormError(error instanceof Error ? error.message : typeof error === 'string' 
                   <div className="mt-8 grid gap-4 sm:grid-cols-[1fr_auto]">
                     <label className="space-y-2 text-sm text-gray-700">
                       <span>Cupom de desconto</span>
-                      <input value={coupon} onChange={(e) => setCoupon(e.target.value)} className="w-full rounded-3xl border border-gray-300 bg-white px-4 py-3 text-sm outline-none focus:border-[#5c0000] focus:ring-2 focus:ring-[#5c0000]/15" placeholder="BREMEN10" />
+                      <input value={coupon} onChange={(e) => setCoupon(e.target.value)} className="w-full rounded-3xl border border-gray-300 bg-white px-4 py-3 text-sm outline-none focus:border-[#5c0000] focus:ring-2 focus:ring-[#5c0000]/15" placeholder="AUTONEXA10" />
                     </label>
                     <button type="button" className="inline-flex items-center justify-center rounded-full bg-[#5c0000] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#7c0000]">
                       Aplicar
@@ -389,7 +389,7 @@ setFormError(error instanceof Error ? error.message : typeof error === 'string' 
             </div>
 
             <div className="rounded-[28px] border-t border-gray-200 bg-white p-6 text-sm text-gray-700">
-              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#5c0000]/90">Benefícios Bremen</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#5c0000]/90">Benefícios AutoNexa</p>
               <div className="mt-5 grid grid-cols-2 gap-4 text-sm text-gray-700">
                 <div className="flex items-center gap-2">
                   <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-[#5c0000] text-white">

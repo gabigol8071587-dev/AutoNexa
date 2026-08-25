@@ -9,7 +9,7 @@ from .serializers import OrderSerializer, ProdutoSerializer
 
 
 def send_order_confirmation_email(order: Order):
-    subject = f'Confirmação de Pedido #{order.id} - Bremen'
+    subject = f'Confirmação de Pedido #{order.id} - AutoNexa'
     recipient = [order.user.email]
     items_html = ''.join(
         f"<tr style='border-bottom:1px solid #e5e5e5;'>"
@@ -28,7 +28,7 @@ def send_order_confirmation_email(order: Order):
               <div style="background:#ffffff; border-radius:24px; overflow:hidden; border:1px solid #e6d8d6;">
                 <div style="background:#5c0000; color:#ffffff; padding:32px 24px; text-align:center;">
                   <h1 style="margin:0; font-size:28px;">Pedido confirmado!</h1>
-                  <p style="margin:8px 0 0; font-size:16px;">Seu comprovante Bremen está abaixo.</p>
+                  <p style="margin:8px 0 0; font-size:16px;">Seu comprovante AutoNexa está abaixo.</p>
                 </div>
                 <div style="padding:32px 24px;">
                   <p style="margin:0 0 16px; font-size:16px;">Olá {order.user.email},</p>

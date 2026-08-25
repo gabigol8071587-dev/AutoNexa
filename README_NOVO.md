@@ -1,9 +1,9 @@
-# BREMEN - Projeto Full Stack
+# AUTONEXA - Projeto Full Stack
 
 Estrutura de **Monorepo** profissional com frontend (React) e backend (Django).
 
 ```
-BREMEN/
+AUTONEXA/
 ├── 📁 frontend/              # Aplicação React
 │   ├── src/                 # Código fonte
 │   ├── public/

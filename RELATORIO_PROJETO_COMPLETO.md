@@ -1,4 +1,4 @@
-# 📋 RELATÓRIO COMPLETO - PROYECTO BREMEN
+# 📋 RELATÓRIO COMPLETO - PROJETO AUTONEXA
 
 **Data:** 25 de Junho de 2026  
 **Status:** ✅ Estrutura Base Implementada  
@@ -9,7 +9,7 @@
 ## 🎯 VISÃO GERAL DO PROJETO
 
 ### Objetivo
-Criar uma **plataforma de e-commerce automotivo** (Bremen Pneus) com uma arquitetura profissional, escalável e segura usando:
+Criar uma **plataforma de e-commerce automotivo** (AutoNexa) com uma arquitetura profissional, escalável e segura usando:
 - **Frontend:** React 18 + TypeScript + Vite + Tailwind CSS
 - **Backend:** Django 4.2 + Django REST Framework + JWT
 - **Banco de Dados:** SQLite (dev) / PostgreSQL (prod)
@@ -23,7 +23,7 @@ Criar uma **plataforma de e-commerce automotivo** (Bremen Pneus) com uma arquite
 ### 1️⃣ ESTRUTURA DO PROJETO (Monorepo)
 
 ```
-BREMEN/
+AUTONEXA/
 ├── frontend/                    ✅ React isolado
 │   ├── src/
 │   │   ├── app/                App.tsx com rotas
@@ -608,7 +608,7 @@ npm run test
 
 ## 🎯 CONCLUSÃO
 
-O projeto **BREMEN** possui uma base profissional e robusta, pronto para desenvolvimento ativo. A arquitetura foi pensada para:
+O projeto **AutoNexa** possui uma base profissional e robusta, pronto para desenvolvimento ativo. A arquitetura foi pensada para:
 
 ✅ **Escalabilidade** - Monorepo bem organizado  
 ✅ **Manutenibilidade** - Código limpo e documentado  
@@ -621,4 +621,4 @@ O projeto **BREMEN** possui uma base profissional e robusta, pronto para desenvo
 ---
 
 *Relatório gerado em 25 de Junho de 2026*  
-*Projeto: BREMEN - E-commerce Automotivo*
+*Projeto: AutoNexa - E-commerce Automotivo*

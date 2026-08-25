@@ -4,7 +4,7 @@ REM Script para rodar o backend em desenvolvimento (Windows)
 setlocal enabledelayedexpansion
 
 echo.
-echo ================ BREMEN Backend Setup ================
+echo ================ AutoNexa Backend Setup ================
 echo.
 
 REM Verificar Python

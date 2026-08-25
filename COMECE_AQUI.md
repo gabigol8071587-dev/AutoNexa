@@ -41,13 +41,13 @@ Sua estrutura agora está **profissional e organizada** em um **Monorepo** com:
 
 **Windows:**
 ```bash
-cd c:\Users\Gabriel\Downloads\BREMEN
+cd c:\Users\Gabriel\Downloads\AUTONEXA
 scripts\setup.bat
 ```
 
 **Linux/Mac:**
 ```bash
-cd ~/BREMEN
+cd ~/AUTONEXA
 bash scripts/setup.sh
 ```
 
@@ -77,13 +77,13 @@ python manage.py createsuperuser
 
 **Windows:**
 ```bash
-cd c:\Users\Gabriel\Downloads\BREMEN
+cd c:\Users\Gabriel\Downloads\AUTONEXA
 scripts\dev.bat
 ```
 
 **Linux/Mac:**
 ```bash
-cd ~/BREMEN
+cd ~/AUTONEXA
 bash scripts/dev.sh
 ```
 
@@ -95,7 +95,7 @@ Acessar:
 ## 📊 Estrutura Resumida
 
 ```
-BREMEN/
+AUTONEXA/
 ├── frontend/          → React (http://localhost:5173)
 ├── backend/           → Django (http://localhost:8000)
 ├── docs/              → Leia SETUP.md primeiro!

@@ -1,4 +1,4 @@
-# Backend BREMEN - Quick Start
+# Backend AutoNexa - Quick Start
 
 ## 🚀 Primeiros Passos (5 minutos)
 

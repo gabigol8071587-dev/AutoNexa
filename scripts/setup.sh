@@ -1,12 +1,12 @@
 #!/bin/bash
-# BREMEN Setup Script - Linux/Mac
+# AutoNexa Setup Script - Linux/Mac
 # Execute: bash scripts/setup.sh
 
 set -e  # Exit on error
 
 echo ""
 echo "============================================"
-echo "   BREMEN - Setup Inicial (Linux/Mac)"
+echo "   AutoNexa - Setup Inicial (Linux/Mac)"
 echo "============================================"
 echo ""
 

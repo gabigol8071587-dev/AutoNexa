@@ -1,4 +1,4 @@
-# ✅ CHECKLIST DE COMPLETUDE - PROJETO BREMEN
+# ✅ CHECKLIST DE COMPLETUDE - PROJETO AUTONEXA
 
 **Data:** 25 de Junho de 2026  
 **Status Geral:** 🟢 85% Completo (Base Implementada)
@@ -479,4 +479,4 @@ Infraestrutura
 
 ---
 
-**Projeto BREMEN - Pronto para Desenvolvimento! 🚀**
+**Projeto AutoNexa - Pronto para Desenvolvimento! 🚀**

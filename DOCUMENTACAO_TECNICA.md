@@ -1,4 +1,4 @@
-# 🏗️ DOCUMENTAÇÃO TÉCNICA - ARQUITETURA BREMEN
+# 🏗️ DOCUMENTAÇÃO TÉCNICA - ARQUITETURA AUTONEXA
 
 **Data:** 25 de Junho de 2026
 
@@ -493,7 +493,7 @@ Backend:
 ## 📦 ESTRUTURA DE PASTAS
 
 ```
-BREMEN/
+AUTONEXA/
 │
 ├── 📁 frontend/
 │   ├── src/
@@ -725,7 +725,7 @@ const aplicarCupom = async () => {
    └─ Pronto para Gunicorn
 
 2. DOCKER
-   ├─ Build imagem backend: docker build -t bremen-backend .
+   ├─ Build imagem backend: docker build -t autonexa-backend .
    ├─ Build imagem frontend: docker build -f Dockerfile.frontend .
    └─ Push para registry (Docker Hub, ECR, etc)
 
@@ -789,4 +789,4 @@ COMANDOS:
 
 ---
 
-**Documentação Técnica Completa - BREMEN**
+**Documentação Técnica Completa - AutoNexa**

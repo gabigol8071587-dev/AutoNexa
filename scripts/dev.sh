@@ -1,10 +1,10 @@
 #!/bin/bash
-# BREMEN Dev Script - Linux/Mac
+# AutoNexa Dev Script - Linux/Mac
 # Execute: bash scripts/dev.sh
 
 echo ""
 echo "============================================"
-echo "   BREMEN - Desenvolvimento (Linux/Mac)"
+echo "   AutoNexa - Desenvolvimento (Linux/Mac)"
 echo "============================================"
 echo ""
 

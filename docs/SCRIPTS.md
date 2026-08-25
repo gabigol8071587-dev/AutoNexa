@@ -1,4 +1,4 @@
-# Scripts de Automação - BREMEN
+# Scripts de Automação - AutoNexa
 
 ## 🪟 Windows
 
@@ -9,7 +9,7 @@
 setlocal enabledelayedexpansion
 
 echo.
-echo ============ BREMEN Setup ============
+echo ============ AutoNexa Setup ============
 echo.
 
 REM Backend
@@ -86,7 +86,7 @@ echo.
 set -e  # Exit on error
 
 echo ""
-echo "========== BREMEN Setup =========="
+echo "========== AutoNexa Setup =========="
 echo ""
 
 # Backend

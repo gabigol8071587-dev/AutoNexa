@@ -1,6 +1,6 @@
 # 📄 SUMÁRIO EXECUTIVO - 1 PÁGINA
 
-**PROJETO BREMEN** | E-commerce Automotivo | 25 de Junho de 2026
+**PROJETO AUTONEXA** | E-commerce Automotivo | 25 de Junho de 2026
 
 ---
 
@@ -31,14 +31,14 @@
 
 ### Windows
 ```bash
-cd c:\Users\Gabriel\Downloads\BREMEN
+cd c:\Users\Gabriel\Downloads\AUTONEXA
 scripts\setup.bat              # Setup (5 min)
 scripts\dev.bat                # Rodar ambos
 ```
 
 ### Linux/Mac
 ```bash
-cd BREMEN
+cd AUTONEXA
 bash scripts/setup.sh          # Setup
 bash scripts/dev.sh            # Rodar
 ```
@@ -80,7 +80,7 @@ bash scripts/dev.sh            # Rodar
 ## 📁 ESTRUTURA
 
 ```
-BREMEN/
+AUTONEXA/
 ├── frontend/          React isolado
 ├── backend/           Django API isolado
 ├── docs/              Documentação (15 arquivos)
@@ -250,7 +250,7 @@ python manage.py migrate
 
 ## ✅ CONCLUSÃO
 
-🚀 **O projeto BREMEN possui uma base sólida e profissional**
+🚀 **O projeto AutoNexa possui uma base sólida e profissional**
 
 - ✅ Arquitetura escalável
 - ✅ Código bem organizado
@@ -265,4 +265,4 @@ python manage.py migrate
 
 *Para mais detalhes, leia [RELATORIO_PROJETO_COMPLETO.md](RELATORIO_PROJETO_COMPLETO.md)*
 
-**Projeto BREMEN | 25 de Junho de 2026**
+**Projeto AutoNexa | 25 de Junho de 2026**

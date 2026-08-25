@@ -18,7 +18,7 @@ interface CartContextData {
 
 const CartContext = createContext<CartContextData | undefined>(undefined);
 
-const CART_STORAGE_KEY = 'bremen_cart';
+const CART_STORAGE_KEY = 'autonexa_cart';
 
 export function CartProvider({ children }: { children: ReactNode }) {
   const [cartItems, setCartItems] = useState<CartItem[]>(() => {

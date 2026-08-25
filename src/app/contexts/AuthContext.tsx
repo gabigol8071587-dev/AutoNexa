@@ -15,7 +15,7 @@ interface AuthContextData {
 }
 
 const AuthContext = createContext<AuthContextData | undefined>(undefined);
-const STORAGE_KEY = 'bremen_auth';
+const STORAGE_KEY = 'autonexa_auth';
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [accessToken, setAccessToken] = useState<string | null>(() => {

@@ -1,4 +1,4 @@
-# Frontend Guide - BREMEN
+# Frontend Guide - AutoNexa
 
 ## 📁 Estrutura
 
@@ -168,7 +168,7 @@ npm run test
 Criar `.env.local`:
 ```
 VITE_API_URL=http://localhost:8000/api/v1
-VITE_APP_NAME=BREMEN
+VITE_APP_NAME=AutoNexa
 ```
 
 ## ✅ Checklist

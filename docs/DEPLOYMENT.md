@@ -1,4 +1,4 @@
-# Deployment - BREMEN
+# Deployment - AutoNexa
 
 ## 🚀 Pré-requisitos
 
@@ -36,7 +36,7 @@ services:
   db:
     image: postgres:14
     environment:
-      POSTGRES_DB: bremen
+      POSTGRES_DB: autonexa
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password
     volumes:
@@ -58,7 +58,7 @@ services:
     environment:
       DEBUG: "False"
       DB_ENGINE: django.db.backends.postgresql
-      DB_NAME: bremen
+      DB_NAME: autonexa
       DB_USER: postgres
       DB_PASSWORD: password
       DB_HOST: db
@@ -114,8 +114,8 @@ sudo apt install -y nodejs
 ### 3. Clonar projeto
 
 ```bash
-git clone https://github.com/seu-usuario/BREMEN.git
-cd BREMEN
+git clone https://github.com/seu-usuario/AUTONEXA.git
+cd AUTONEXA
 ```
 
 ### 4. Setup Backend
@@ -139,7 +139,7 @@ Exemplo `.env`:
 DEBUG=False
 SECRET_KEY=sua-chave-segura-aqui
 DB_ENGINE=django.db.backends.postgresql
-DB_NAME=bremen
+DB_NAME=autonexa
 DB_USER=postgres
 DB_PASSWORD=senha-segura
 DB_HOST=localhost
@@ -186,7 +186,7 @@ gunicorn config.wsgi:application \
 ### 8. Nginx Config
 
 ```bash
-sudo nano /etc/nginx/sites-available/bremen
+sudo nano /etc/nginx/sites-available/autonexa
 ```
 
 ```nginx
@@ -218,16 +218,16 @@ server {
     }
 
     location /static/ {
-        alias /home/user/BREMEN/backend/staticfiles/;
+        alias /home/user/AUTONEXA/backend/staticfiles/;
     }
 
     location /media/ {
-        alias /home/user/BREMEN/backend/media/;
+        alias /home/user/AUTONEXA/backend/media/;
     }
 
     # Frontend
     location / {
-        root /home/user/BREMEN/frontend/dist;
+        root /home/user/AUTONEXA/frontend/dist;
         try_files $uri $uri/ /index.html;
     }
 
@@ -257,18 +257,18 @@ sudo certbot certonly --nginx -d seu-dominio.com -d www.seu-dominio.com
 ### 10. Systemd Service
 
 ```bash
-sudo nano /etc/systemd/system/bremen-backend.service
+sudo nano /etc/systemd/system/autonexa-backend.service
 ```
 
 ```ini
 [Unit]
-Description=BREMEN Backend
+Description=AutoNexa Backend
 After=network.target
 
 [Service]
 User=www-data
-WorkingDirectory=/home/user/BREMEN/backend
-ExecStart=/home/user/BREMEN/backend/venv/bin/gunicorn \
+WorkingDirectory=/home/user/AUTONEXA/backend
+ExecStart=/home/user/AUTONEXA/backend/venv/bin/gunicorn \
   config.wsgi:application \
   --bind 0.0.0.0:8000 \
   --workers 4
@@ -280,14 +280,14 @@ WantedBy=multi-user.target
 
 ```bash
 sudo systemctl daemon-reload
-sudo systemctl start bremen-backend
-sudo systemctl enable bremen-backend
+sudo systemctl start autonexa-backend
+sudo systemctl enable autonexa-backend
 ```
 
 ### 11. Nginx
 
 ```bash
-sudo ln -s /etc/nginx/sites-available/bremen /etc/nginx/sites-enabled/
+sudo ln -s /etc/nginx/sites-available/autonexa /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl restart nginx
 ```
@@ -316,14 +316,14 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_KEY }}
           script: |
-            cd ~/BREMEN
+            cd ~/AUTONEXA
             git pull origin main
             cd backend
             source venv/bin/activate
             pip install -r requirements.txt
             python manage.py migrate
             python manage.py collectstatic --noinput
-            sudo systemctl restart bremen-backend
+            sudo systemctl restart autonexa-backend
             
             cd ../frontend
             npm install
@@ -355,10 +355,10 @@ ps aux | grep nginx
 
 ```bash
 # Database
-pg_dump -U postgres bremen > backup.sql
+pg_dump -U postgres autonexa > backup.sql
 
 # Arquivo
-tar -czf backup.tar.gz /home/user/BREMEN
+tar -czf backup.tar.gz /home/user/AUTONEXA
 ```
 
 ## ⚠️ Checklist Final

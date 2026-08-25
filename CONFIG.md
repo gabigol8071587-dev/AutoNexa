@@ -1,9 +1,9 @@
-# Configuração do Projeto - BREMEN
+# Configuração do Projeto - AutoNexa
 
 ## Estrutura de Pastas
 
 ```
-BREMEN/
+AUTONEXA/
 │
 ├── 📁 frontend/                 # React + Vite + TypeScript
 │   ├── src/

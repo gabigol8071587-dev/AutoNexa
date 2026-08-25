@@ -5,9 +5,9 @@ services:
     image: postgres:15
     restart: unless-stopped
     environment:
-      POSTGRES_DB: bremen_db
-      POSTGRES_USER: bremen_user
-      POSTGRES_PASSWORD: bremen_password
+      POSTGRES_DB: autonexa_db
+      POSTGRES_USER: autonexa_user
+      POSTGRES_PASSWORD: autonexa_password
     volumes:
       - postgres_data:/var/lib/postgresql/data
     ports:

@@ -1,12 +1,12 @@
 @echo off
-REM BREMEN Setup Script - Windows
+REM AutoNexa Setup Script - Windows
 REM Execute este arquivo para fazer setup inicial do projeto
 
 setlocal enabledelayedexpansion
 
 echo.
 echo ============================================
-echo   BREMEN - Setup Inicial (Windows)
+echo   AutoNexa - Setup Inicial (Windows)
 echo ============================================
 echo.
 

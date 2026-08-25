@@ -1,10 +1,10 @@
 @echo off
-REM BREMEN Dev Script - Windows
+REM AutoNexa Dev Script - Windows
 REM Roda frontend e backend simultaneamente
 
 echo.
 echo ============================================
-echo   BREMEN - Desenvolvimento (Windows)
+echo   AutoNexa - Desenvolvimento (Windows)
 echo ============================================
 echo.
 

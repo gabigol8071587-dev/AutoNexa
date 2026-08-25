@@ -1,5 +1,5 @@
 ```
-BREMEN/
+AUTONEXA/
 │
 ├── 📁 frontend/                         # React + TypeScript + Vite
 │   ├── src/

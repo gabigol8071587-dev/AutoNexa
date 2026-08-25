@@ -1,4 +1,4 @@
-# Backend - BREMEN
+# Backend - AutoNexa
 
 Backend Django com autenticação JWT, sistema de roles e separação entre rotas públicas (clientes) e administrativas.
 
@@ -180,7 +180,7 @@ pip install psycopg2-binary
 ```python
 # .env
 DB_ENGINE=django.db.backends.postgresql
-DB_NAME=bremen_db
+DB_NAME=autonexa_db
 DB_USER=postgres
 DB_PASSWORD=sua-senha
 DB_HOST=localhost

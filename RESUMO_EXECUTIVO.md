@@ -1,4 +1,4 @@
-# 📋 RESUMO EXECUTIVO - PROJETO BREMEN
+# 📋 RESUMO EXECUTIVO - PROJETO AUTONEXA
 
 **Data:** 25 de Junho de 2026 | **Status:** ✅ Estrutura Base Implementada
 
@@ -66,14 +66,14 @@
 
 ### Windows
 ```bash
-cd c:\Users\Gabriel\Downloads\BREMEN
+cd c:\Users\Gabriel\Downloads\AUTONEXA
 scripts\setup.bat          # Setup inicial (5-10 min)
 scripts\dev.bat            # Rodar dev (abre frontend + backend)
 ```
 
 ### Linux/Mac
 ```bash
-cd ~/BREMEN
+cd ~/AUTONEXA
 bash scripts/setup.sh      # Setup inicial
 bash scripts/dev.sh        # Rodar dev
 ```
@@ -90,7 +90,7 @@ Admin Django: http://localhost:8000/admin
 ## 📁 ESTRUTURA FINAL
 
 ```
-BREMEN/
+AUTONEXA/
 ├── frontend/           → React isolado
 ├── backend/            → Django API isolado
 ├── docs/               → 11 arquivos documentação

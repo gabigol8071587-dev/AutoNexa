@@ -1,4 +1,4 @@
-# Setup Inicial - BREMEN
+# Setup Inicial - AutoNexa
 
 ## 📋 Pré-requisitos
 
